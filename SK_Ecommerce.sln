@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WEB_API_Project", "WEB_API_Project", "{EE0F525A-318B-4A80-A22D-B271C3CFFE4B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catelog", "Catelog", "{50A001D6-017E-45D1-81D4-3FB6C721AF0C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Catelog", "WEB_API_Project\Catelog\Catelog\Catelog.csproj", "{A1033293-3F53-45FB-A129-3DA2F7B63FFA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Catelog.Core", "WEB_API_Project\Catelog\Catelog.Core\Catelog.Core.csproj", "{C6207840-9340-4A95-B8E6-4456A9837C5C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Catelog.Infrastructure", "WEB_API_Project\Catelog\Catelog.Infrastructure\Catelog.Infrastructure.csproj", "{8AECFDE7-7A3A-40AC-837D-28C4B50AC561}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Catelog.Application", "Catelog.Application\Catelog.Application.csproj", "{D9708FE1-95D2-45CD-A02B-072B14806F84}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Catelog.Pattern", "Catelog.Pattern\Catelog.Pattern.csproj", "{6B9A57A2-C135-464F-AFA5-0EC6798707D4}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{EDC557D7-00C1-4EA7-A5F5-3BADF80C59AC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1033293-3F53-45FB-A129-3DA2F7B63FFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1033293-3F53-45FB-A129-3DA2F7B63FFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1033293-3F53-45FB-A129-3DA2F7B63FFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1033293-3F53-45FB-A129-3DA2F7B63FFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6207840-9340-4A95-B8E6-4456A9837C5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6207840-9340-4A95-B8E6-4456A9837C5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6207840-9340-4A95-B8E6-4456A9837C5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6207840-9340-4A95-B8E6-4456A9837C5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AECFDE7-7A3A-40AC-837D-28C4B50AC561}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AECFDE7-7A3A-40AC-837D-28C4B50AC561}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AECFDE7-7A3A-40AC-837D-28C4B50AC561}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AECFDE7-7A3A-40AC-837D-28C4B50AC561}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9708FE1-95D2-45CD-A02B-072B14806F84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9708FE1-95D2-45CD-A02B-072B14806F84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9708FE1-95D2-45CD-A02B-072B14806F84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9708FE1-95D2-45CD-A02B-072B14806F84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B9A57A2-C135-464F-AFA5-0EC6798707D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B9A57A2-C135-464F-AFA5-0EC6798707D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B9A57A2-C135-464F-AFA5-0EC6798707D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B9A57A2-C135-464F-AFA5-0EC6798707D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDC557D7-00C1-4EA7-A5F5-3BADF80C59AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDC557D7-00C1-4EA7-A5F5-3BADF80C59AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDC557D7-00C1-4EA7-A5F5-3BADF80C59AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDC557D7-00C1-4EA7-A5F5-3BADF80C59AC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{50A001D6-017E-45D1-81D4-3FB6C721AF0C} = {EE0F525A-318B-4A80-A22D-B271C3CFFE4B}
+		{A1033293-3F53-45FB-A129-3DA2F7B63FFA} = {50A001D6-017E-45D1-81D4-3FB6C721AF0C}
+		{C6207840-9340-4A95-B8E6-4456A9837C5C} = {50A001D6-017E-45D1-81D4-3FB6C721AF0C}
+		{8AECFDE7-7A3A-40AC-837D-28C4B50AC561} = {50A001D6-017E-45D1-81D4-3FB6C721AF0C}
+		{D9708FE1-95D2-45CD-A02B-072B14806F84} = {50A001D6-017E-45D1-81D4-3FB6C721AF0C}
+		{6B9A57A2-C135-464F-AFA5-0EC6798707D4} = {50A001D6-017E-45D1-81D4-3FB6C721AF0C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {365B656C-41EF-4FE4-84F0-9585297300F6}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+version: '3.4'
+
+services:
+  catelogdb:
+    image: mongo
+  catelog:
+    image: ${DOCKER_REGISTRY-}catelog
+    build:
+      context: .
+      dockerfile: WEB_API_Project/Catelog/Catelog/Dockerfile

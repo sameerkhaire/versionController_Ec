@@ -1,0 +1,82 @@
+[
+  {
+    "Id": "648c2a5f60a2b63662f5c7a5",
+    "Name": "Adidas Running Shoes",
+    "Summary": "Comfortable running shoes for athletes",
+    "Description": "These Adidas running shoes are designed for maximum comfort and support during long runs. Featuring breathable mesh fabric and a responsive sole.",
+    "ImageFile": "adidas_running_shoes.jpg",
+    "Brands": {
+      "Id": "5f3b2f5f60a2b63662f5b6f1",
+      "Name": "Adidas"
+    },
+    "Types": {
+      "Id": "648c2a5f60a2b63662f5c7a1",
+      "Name": "Shoes"
+    },
+    "price": 120.99
+  },
+  {
+    "Id": "648c2a5f60a2b63662f5c7a6",
+    "Name": "Puma Football Cleats",
+    "Summary": "High-performance cleats for professional football players",
+    "Description": "These Puma football cleats are designed for speed and agility on the field. Lightweight, durable, and with excellent traction for quick movements.",
+    "ImageFile": "puma_football_cleats.jpg",
+    "Brands": {
+      "Id": "5f3b2f5f60a2b63662f5b6f2",
+      "Name": "Puma"
+    },
+    "Types": {
+      "Id": "648c2a5f60a2b63662f5c7a2",
+      "Name": "Football"
+    },
+    "price": 85.50
+  },
+  {
+    "Id": "648c2a5f60a2b63662f5c7a7",
+    "Name": "Nike Racket",
+    "Summary": "High-quality racket for advanced tennis players",
+    "Description": "The Nike tennis racket is built with precision for competitive players. It offers excellent control and power for every shot on the court.",
+    "ImageFile": "nike_racket.jpg",
+    "Brands": {
+      "Id": "5f3b2f5f60a2b63662f5b6f3",
+      "Name": "Nike"
+    },
+    "Types": {
+      "Id": "648c2a5f60a2b63662f5c7a3",
+      "Name": "Rackets"
+    },
+    "price": 159.99
+  },
+  {
+    "Id": "648c2a5f60a2b63662f5c7a8",
+    "Name": "Victor Kit Bag",
+    "Summary": "Durable and spacious kit bag for athletes",
+    "Description": "The Victor kit bag provides ample space for your sports gear. With multiple compartments and durable zippers, it’s perfect for organizing your equipment.",
+    "ImageFile": "victor_kit_bag.jpg",
+    "Brands": {
+      "Id": "5f3b2f5f60a2b63662f5b6f4",
+      "Name": "Victor"
+    },
+    "Types": {
+      "Id": "648c2a5f60a2b63662f5c7a4",
+      "Name": "Kit Bags"
+    },
+    "price": 45.75
+  },
+  {
+    "Id": "648c2a5f60a2b63662f5c7a9",
+    "Name": "Yonex Badminton Racket",
+    "Summary": "Precision-crafted racket for competitive badminton players",
+    "Description": "The Yonex badminton racket offers superior control and power, allowing players to execute precise shots during intense games.",
+    "ImageFile": "yonex_badminton_racket.jpg",
+    "Brands": {
+      "Id": "5f3b2f5f60a2b63662f5b6f5",
+      "Name": "Yonex"
+    },
+    "Types": {
+      "Id": "648c2a5f60a2b63662f5c7a3",
+      "Name": "Rackets"
+    },
+    "price": 95.00
+  }
+]
